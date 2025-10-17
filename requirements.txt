@@ -1,0 +1,19 @@
+# Installation: pip install -r requirements.txt
+pyspark
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+graphframes
+
+# ========================================
+# GraphFrames (loaded via Maven)
+# ========================================
+# Note: graphframes จะถูกโหลดผ่าน Maven repository
+# โดยใช้ spark.jars.packages="graphframes:graphframes:0.8.3-spark3.5-s_2.12"
+# ไม่ต้อง pip install
+# แค่รันใน terminal(cmd): python downloadgraphframe.py เพื่อดาวน์โหลดล่วงหน้า 
+# ไฟล์จะอยู่ที่ C:\Users\Owen\.ivy2\jars\ 
+# ชื่อไฟล์ graphframes_graphframes-0.8.3-spark3.5-s_2.12.jar
